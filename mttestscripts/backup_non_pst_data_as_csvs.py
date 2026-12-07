@@ -19,7 +19,7 @@ def backup_all_data_parquet_into_csv_files(backup_root):
         
         source_files_path = os.path.join(config.get_element("parquet_store"), folder)
         target_files_path = os.path.join(backup_root, folder)
-        #print(target_files_path)
+        print(target_files_path)
         back_up_parquet_into_csv(source_folder=source_files_path, backup_folder=target_files_path)
 
     #back up barchart 
@@ -48,6 +48,7 @@ if __name__ == "__main__":
     back_up_root= config.get_element("parquet_store") 
 
     back_up_root = os.path.join(back_up_root,  '../DATABackup')
+    print(back_up_root)
     backup_all_data_parquet_into_csv_files(back_up_root)
 
     destination_path = '/mnt/sdb1/DATABackup/'

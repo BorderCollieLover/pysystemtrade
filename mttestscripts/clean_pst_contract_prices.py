@@ -164,6 +164,7 @@ def dedup_all_pst_contract_prices():
         #contract_dates = list(set([contract[:6] for contract in list_of_contracts]))
         for contract_date in price_dts:
             contract = futuresContract(instrument_code, contract_date)
+            print(contract)
             dedup_contract_prices(contract)
 
 #remove zero volume bars from PST futures contract prices data in a parquet file
